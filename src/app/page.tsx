@@ -202,7 +202,7 @@ function ProgressCard({ tone, label, title, teacher, progress, lessons: lessonCo
         <div className="art-shape">{tone === "database" ? <span>SELECT<br /><b>learners</b><br />FROM utg</span> : <Icon name="spark" size={26} />}</div>
       </div>
       <div className="progress-info">
-        <div className="card-overline">{lessons} lessons</div>
+        <div className="card-overline">{lessonCount} lessons</div>
         <h3>{title}</h3>
         <p>{teacher}</p>
         <div className="progress-row"><div className="progress-track"><span style={{ width: `${progress}%` }} /></div><strong>{progress}%</strong></div>
@@ -231,9 +231,9 @@ function ScheduleCard() {
   return (
     <section className="panel schedule-panel" id="schedule">
       <div className="section-heading compact-heading"><div><p className="eyebrow">YOUR PLAN</p><h2>This week</h2></div><button className="text-button">Full calendar <Icon name="arrow" size={15} /></button></div>
-      <div className="week-strip" aria-label="Week of September 16">
-        {[["M", "16"], ["T", "17"], ["W", "18"], ["T", "19"], ["F", "20"], ["S", "21"], ["S", "22"]].map(([day, date], index) => (
-          <div className={`week-day${index === 2 ? " week-day-active" : ""}${index === 4 ? " week-day-has-event" : ""}`} key={`${day}${date}`}><span>{day}</span><strong>{date}</strong></div>
+      <div className="week-strip" aria-label="Week of November 30">
+        {[["M", "30"], ["T", "1"], ["W", "2"], ["T", "3"], ["F", "4"], ["S", "5"], ["S", "6"]].map(([day, date], index) => (
+          <div className={`week-day${index === 4 ? " week-day-active" : ""}${index === 4 ? " week-day-has-event" : ""}`} key={`${day}${date}`}><span>{day}</span><strong>{date}</strong></div>
         ))}
       </div>
       <div className="schedule-event">
@@ -255,7 +255,7 @@ function HomeScreen({ onOpenCourse }: { onOpenCourse: () => void }) {
   return (
     <main className="page-content home-content" id="home">
       <div className="welcome-row">
-        <div><p className="eyebrow">WEDNESDAY, SEPTEMBER 18, 2024</p><h1>Good morning, Fatou <span className="wave-mark">✳</span></h1><p className="welcome-subtitle">A little progress each day adds up to big results.</p></div>
+        <div><p className="eyebrow">FRIDAY, DECEMBER 4, 2026</p><h1>Welcome back, Fatou <span className="wave-mark">✳</span></h1><p className="welcome-subtitle">A little progress each day adds up to big results.</p></div>
         <button className="streak-card"><span className="streak-icon"><Icon name="spark" size={18} /></span><span><strong>4 day streak</strong><small>You&apos;re building a habit</small></span><Icon name="chevron" size={17} /></button>
       </div>
 

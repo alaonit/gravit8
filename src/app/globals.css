@@ -587,7 +587,7 @@ h3 {
 
 .home-side-column {
   gap: 17px;
-  padding-top: 405px;
+  padding-top: 0;
 }
 
 .live-card {
@@ -2206,7 +2206,7 @@ h3 {
   }
 
   .home-side-column {
-    padding-top: 405px;
+    padding-top: 0;
   }
 
   .live-card {
@@ -2297,6 +2297,8 @@ h3 {
 
   .sidebar-nav {
     display: flex;
+    width: 100%;
+    min-width: 0;
     overflow-x: auto;
     gap: 5px;
     padding-bottom: 1px;
